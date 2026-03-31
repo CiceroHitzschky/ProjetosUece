@@ -1,1 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projetos do Colegiado</title>
 
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    background: #f4f7f6;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+    color: #0a3d62;
+}
+
+/* Abas */
+.tabs {
+    display: flex;
+    justify-content: center;
+    background: #0a3d62;
+}
+
+.tab-button {
+    padding: 15px 25px;
+    cursor: pointer;
+    color: white;
+    border: none;
+    background: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.tab-button:hover {
+    background: #38ada9;
+}
+
+.tab-button.active {
+    background: #e67e22;
+}
+
+/* Conteúdo */
+.tab-content {
+    display: none;
+    padding: 20px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+    border-top: 5px solid #38ada9;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.image-placeholder {
+    height: 180px;
+    background: linear-gradient(135deg, #38ada9, #78e08f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card h3 {
+    margin: 0;
+    color: #0a3d62;
+    font-size: 17px;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.descricao {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Projetos do Colegiado</h1>
+
+<div class="tabs">
+    <button class="tab-button active" onclick="openTab(event, 'ic')">Iniciação Científica</button>
+    <button class="tab-button" onclick="openTab(event, 'monitoria')">Monitoria</button>
+    <button class="tab-button" onclick="openTab(event, 'extensao')">Extensão</button>
+    <button class="tab-button" onclick="openTab(event, 'pca')">Competições</button>
+</div>
+
+<!-- IC -->
+<div id="ic" class="tab-content active">
+<div class="grid">
+
+<div class="card"><div class="image-placeholder">Igor</div><div class="card-content">
+<h3>Introdução à Teoria da Medida</h3>
+<p><strong>Bolsista:</strong> Igor César Lima de Bulhões</p>
+<p><strong>Semestre:</strong> 3º</p>
+<p><strong>Orientador:</strong> Flávio Falcão</p>
+<p><strong>Programa:</strong> FUNCAP</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Arthur</div><div class="card-content">
+<h3>Espaços de Sobolev</h3>
+<p><strong>Bolsista:</strong> Arthur Menezes Lima</p>
+<p><strong>Semestre:</strong> 6º</p>
+<p><strong>Orientador:</strong> Flávio Falcão</p>
+<p><strong>Programa:</strong> CNPq</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Gabrielly</div><div class="card-content">
+<h3>Quadrante Triangular</h3>
+<p><strong>Bolsista:</strong> Gabrielly da Costa Oliveira</p>
+<p><strong>Semestre:</strong> 5º</p>
+<p><strong>Orientador:</strong> Ana Carolina</p>
+<p><strong>Programa:</strong> CNPq</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Edvan</div><div class="card-content">
+<h3>Setor de Gunter</h3>
+<p><strong>Bolsista:</strong> Edvan Mendes</p>
+<p><strong>Semestre:</strong> 8º</p>
+<p><strong>Orientador:</strong> Ana Carolina</p>
+<p><strong>Programa:</strong> FUNCAP</p>
+</div></div>
+
+</div>
+</div>
+
+<!-- Monitoria -->
+<div id="monitoria" class="tab-content">
+<div class="grid">
+
+<div class="card"><div class="image-placeholder">Luiz</div><div class="card-content">
+<h3>Matemática Discreta</h3>
+<p><strong>Bolsista:</strong> Luiz Gustavo</p>
+<p><strong>Semestre:</strong> 7º</p>
+<p><strong>Orientador:</strong> Cícero Hitzschky</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Rayssa</div><div class="card-content">
+<h3>Matemática Discreta</h3>
+<p><strong>Bolsista:</strong> Rayssa Vitória</p>
+<p><strong>Semestre:</strong> 5º</p>
+<p><strong>Orientador:</strong> Cícero Hitzschky</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Camila</div><div class="card-content">
+<h3>Cálculo 3</h3>
+<p><strong>Bolsista:</strong> Camila Nascimento</p>
+<p><strong>Semestre:</strong> 7º</p>
+<p><strong>Orientador:</strong> Emanoel</p>
+</div></div>
+
+</div>
+</div>
+
+<!-- Extensão -->
+<div id="extensao" class="tab-content">
+<div class="grid">
+
+<div class="card"><div class="image-placeholder">Amanda</div><div class="card-content">
+<h3>LABMATEN</h3>
+<p><strong>Bolsista:</strong> Amanda Ellen</p>
+<p><strong>Semestre:</strong> 2026.1</p>
+<p><strong>Orientador:</strong> Ana Carolina</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Kauã</div><div class="card-content">
+<h3>Competições Acadêmicas</h3>
+<p><strong>Bolsista:</strong> Kauã Expedito</p>
+<p><strong>Semestre:</strong> 1º</p>
+<p><strong>Orientador:</strong> Emanoel</p>
+</div></div>
+
+</div>
+</div>
+
+<!-- PCA -->
+<div id="pca" class="tab-content">
+<div class="grid">
+
+<div class="card"><div class="image-placeholder">Gabriel</div><div class="card-content">
+<h3>Competições</h3>
+<p><strong>Bolsista:</strong> Gabriel Nunes</p>
+<p><strong>Semestre:</strong> 5º</p>
+<p><strong>Orientador:</strong> Emanoel</p>
+</div></div>
+
+<div class="card"><div class="image-placeholder">Rafael</div><div class="card-content">
+<h3>Competições</h3>
+<p><strong>Bolsista:</strong> Rafael Matos</p>
+<p><strong>Semestre:</strong> 3º</p>
+<p><strong>Orientador:</strong> Emanoel</p>
+</div></div>
+
+</div>
+</div>
+
+<script>
+function openTab(evt, tabName) {
+    let tabcontent = document.getElementsByClassName("tab-content");
+    for (let i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].classList.remove("active");
+    }
+
+    let tabbuttons = document.getElementsByClassName("tab-button");
+    for (let i = 0; i < tabbuttons.length; i++) {
+        tabbuttons[i].classList.remove("active");
+    }
+
+    document.getElementById(tabName).classList.add("active");
+    evt.currentTarget.classList.add("active");
+}
+</script>
+
+</body>
+</html>
